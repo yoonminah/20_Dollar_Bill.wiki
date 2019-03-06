@@ -1,4 +1,6 @@
 # Download virtual Box
+#ISO파일, 기본설정 정보!
+
 #VBoxManager 를 통한 관리
 
 #등록된 vm list
