@@ -10,7 +10,7 @@ port =15000
 vi /etc/sysconfig/iptables
 -A INPUT -p tcp -m state --state NEW -m tcp --dport 15000 -j ACCEPT
 
-service iptables start
+service iptables restart
 service mysql restart
 </code></pre>
 
