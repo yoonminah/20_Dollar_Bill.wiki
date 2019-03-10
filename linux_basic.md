@@ -6,7 +6,7 @@
 * touch - 파일의 용량이 0인 파일을 생성, 날짜 변경하는 명령어<br>
  touch `file_name` | touch -c `file_name`(현재시간으로 파일 시간 변경)
 * mkdir - 디렉토리를 생성하는 명령어<br>
- mkdir `dir_name` | mkdir `dir_name`/`sub_dir_name` (없는 파일 하위까지 모두 생성) |
+ mkdir `dir_name` | mkdir -p `dir_name`/`sub_dir_name` (없는 파일 하위까지 모두 생성) |
  mkdir -m 744 `dir_name`
 * cp - 파일을 복사하는 명령어<br>
  cp `file_name` `copy_file_name` | cp -R `dir_name` dir_location (하위 파일 모두 카피)
